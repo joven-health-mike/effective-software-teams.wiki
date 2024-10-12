@@ -1,0 +1,1 @@
+This wiki outlines the qualities of an effective software development team.
